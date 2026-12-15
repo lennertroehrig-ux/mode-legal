@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>MODE — Impressum, Datenschutz & Support</title>
+<title>MODE: Impressum, Datenschutz & Support</title>
 <style>
   :root { color-scheme: light dark; }
   body { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px;
@@ -18,121 +18,155 @@
 </style>
 </head>
 <body>
+<!--
+  Code und Text gehören zusammen. Diese Seite beschreibt, was die App MODE tut.
+  Ändert sich im Code, welche Daten wohin gehen, diesen Text im selben Schritt anpassen,
+  ebenso die Kopie in mode-app/privacy.html und den Bildschirm „Datenschutz, Bedingungen &
+  Sicherheit“ in mode-app/profileview.js. Wichtige Stellen:
+  - was an Anthropic geht: mode-app/functions/index.js (validateInput, buildUserMessage)
+  - Hinweis vor dem ersten Plan: mode-app/aiplan.js (Consent)
+  - was mit dem Konto gespeichert wird: mode-app/firestore.js (pushUser)
+  - Nutzungsstatistik: mode-app/telemetry.js (aktiv erst mit appID)
+-->
 
 <h1>MODE</h1>
-<p class="muted">Impressum · Datenschutzerklärung · Support &nbsp;|&nbsp; Stand: Dezember 2026</p>
-<nav><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#support">Support</a><a href="#english">English</a></nav>
+<p class="muted">Impressum · Datenschutzerklärung · Nutzungsbedingungen · Support &nbsp;|&nbsp; Stand: Dezember 2026</p>
+<nav><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="#support">Support</a><a href="#english">English</a></nav>
 
 <h2 id="impressum">Impressum</h2>
 <p>Angaben gemäß § 5 DDG</p>
 <address>
-  Lennert Röhrig<br>
-  Altonaer Straße 2<br>
+  Trinity Apps (Einzelunternehmen)<br>
+  Inhaber: Lennert Röhrig<br>
+  Altonaer Str. 2<br>
   12623 Berlin<br>
   Deutschland
 </address>
 <h3>Kontakt</h3>
-<p>E-Mail: <a href="mailto:lennert.roehrig@gmail.com">lennert.roehrig@gmail.com</a><br>
-Telefon: <a href="tel:+4915206140375">+49 1520 6140375</a></p>
-<h3>Umsatzsteuer</h3>
-<p>Als Kleinunternehmer im Sinne von § 19 UStG wird keine Umsatzsteuer ausgewiesen.</p>
-
-<h3>Verantwortlich für den Inhalt</h3>
+<p>E-Mail: <a href="mailto:kontakt@trinity-apps.de">kontakt@trinity-apps.de</a><br>
+Telefon: <a href="tel:+4915206140375">+49 152 06140375</a></p>
+<h3>Wirtschafts-Identifikationsnummer</h3>
+<p>DE464764878-00001</p>
+<h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
 <p>Lennert Röhrig, Anschrift wie oben.</p>
+<h3>Verbraucherstreitbeilegung</h3>
+<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
 <h2 id="datenschutz">Datenschutzerklärung</h2>
 
 <h3>1. Verantwortlicher</h3>
-<p>Verantwortlich für die Datenverarbeitung in der App MODE ist:</p>
+<p>Verantwortlich für die Datenverarbeitung in der App MODE und auf dieser Seite ist:</p>
 <address>
-  Lennert Röhrig<br>
-  Altonaer Straße 2, 12623 Berlin, Deutschland<br>
-  <a href="mailto:lennert.roehrig@gmail.com">lennert.roehrig@gmail.com</a>
+  Trinity Apps, Inhaber Lennert Röhrig<br>
+  Altonaer Str. 2, 12623 Berlin, Deutschland<br>
+  <a href="mailto:kontakt@trinity-apps.de">kontakt@trinity-apps.de</a>
 </address>
+<p>Kurz vorweg: Ohne Konto bleibt alles auf deinem Gerät. Es gibt keine Werbung, kein Tracking über andere Apps oder Websites, und wir verkaufen keine Daten.</p>
 
 <h3>2. Welche Daten wir verarbeiten</h3>
 <ul>
-  <li><strong>Kontodaten:</strong> Deine E-Mail-Adresse sowie ein verschlüsseltes Passwort. Bei Anmeldung über Google oder Apple erhalten wir von dort deine E-Mail-Adresse, deinen Anzeigenamen und eine Kennung, bei Apple ggf. eine anonymisierte Weiterleitungsadresse.</li>
-  <li><strong>Kaufdaten:</strong> Wenn du MODE Pro kaufst, ob und welches Abo bzw. welchen Einmalkauf du hast und wann es abläuft. Zahlungsdaten (z. B. Kreditkarte) sehen wir nie; die Zahlung läuft ausschließlich über Apple.</li>
-  <li><strong>Nutzungsdaten:</strong> Dein Fortschritt in der App — gewählter Modus, abgehakte Aufgaben, Serie (Streak), Level, Abzeichen und deine Community-Beiträge.</li>
-  <li><strong>Lokale Daten:</strong> Ohne Anmeldung verbleiben diese Angaben ausschließlich auf deinem Gerät.</li>
-  <li><strong>Anonyme Nutzungsstatistik:</strong> Zählungen ohne Bezug zu deiner Person, siehe Abschnitt 5. Sie werden auch ohne Anmeldung gesendet, solange du sie nicht ausschaltest.</li>
-  <li><strong>Personalisierte Routine:</strong> Wenn du sie nutzt, dein Ziel, optional dein Zieldatum, deine Aufsteh- und Schlafenszeit, deine festen Termine pro Wochentag, was du gerade machst (zum Beispiel Schule oder Arbeit), deine Altersgruppe, wie viel Zeit am Tag du für dein Ziel einplanst, deine optionale Notiz und der daraus erstellte Plan, siehe Abschnitt 6.</li>
-  <li><strong>Profil:</strong> Der Name und das Profilfoto, die du in der App festlegst (beides freiwillig). Mit Anmeldung werden sie mit deinem Konto gespeichert.</li>
-  <li><strong>Challenges mit Freunden:</strong> Wenn du mitmachst, dein Anzeigename, dein Profilfoto (falls festgelegt) und dein Fortschritt in der Challenge, sichtbar nur für ihre Mitglieder, siehe Abschnitt 7.</li>
-  <li><strong>Erinnerung und Bewertung:</strong> Die tägliche Erinnerung wird nur auf deinem Gerät geplant. Die Bitte um eine Bewertung zeigt Apples eigenes Fenster; deine Bewertung geht direkt an Apple, wir erhalten darüber keine Daten.</li>
+  <li><strong>Kontodaten:</strong> Deine E-Mail-Adresse und ein verschlüsseltes Passwort. Bei Anmeldung über Google oder Apple erhalten wir von dort deine E-Mail-Adresse, deinen Anzeigenamen und eine Kennung, bei Apple gegebenenfalls eine anonymisierte Weiterleitungsadresse.</li>
+  <li><strong>Kaufdaten:</strong> Wenn du MODE Pro kaufst, ob und welches Abo oder welchen Einmalkauf du hast und wann es abläuft. Zahlungsdaten wie deine Karte sehen wir nie. Die Zahlung läuft ausschließlich über Apple.</li>
+  <li><strong>Fortschritt:</strong> Gewählte Routine, abgehakte Aufgaben, Serie, Level, Abzeichen und deine Community-Beiträge.</li>
+  <li><strong>Profil:</strong> Der Name und das Profilfoto, die du in der App festlegst. Beides ist freiwillig.</li>
+  <li><strong>Personalisierte Routine:</strong> Wenn du sie nutzt, deine Angaben dafür und der daraus erstellte Plan, siehe Abschnitt 5.</li>
+  <li><strong>Challenges mit Freunden:</strong> Wenn du mitmachst, dein Anzeigename, dein Profilfoto (falls festgelegt) und dein Fortschritt in der Challenge, siehe Abschnitt 6.</li>
+  <li><strong>Nur auf deinem Gerät:</strong> Ohne Anmeldung bleiben alle diese Angaben auf deinem Gerät. Zahlen, die du beim Abhaken einträgst (zum Beispiel Liegestütze oder Kilometer), bleiben immer auf deinem Gerät.</li>
+  <li><strong>Erinnerung und Bewertung:</strong> Die tägliche Erinnerung wird nur auf deinem Gerät geplant. Die Bitte um eine Bewertung zeigt Apples eigenes Fenster. Deine Bewertung geht direkt an Apple, wir erhalten darüber keine Daten.</li>
 </ul>
-<p>Wir verarbeiten <strong>keine</strong> Gesundheitsdaten im Sinne des Art. 9 DSGVO. Die App wertet nicht aus, ob du eine Aufgabe tatsächlich ausgeführt hast — sie speichert nur, ob du sie abgehakt hast.</p>
+<p>Wir fragen keine Gesundheitsdaten im Sinne des Art. 9 DSGVO ab. Die App speichert nur, ob du eine Aufgabe abgehakt hast, nicht, ob du sie wirklich gemacht hast. Bitte schreib auch in Ziel und Notiz der personalisierten Routine keine Angaben zu deiner Gesundheit.</p>
 
 <h3>3. Zweck und Rechtsgrundlage</h3>
-<p>Die Verarbeitung deiner Konto-, Fortschritts- und Kaufdaten dient ausschließlich der Bereitstellung der App: Anmeldung und Synchronisierung deines Fortschritts zwischen deinen Geräten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Nutzungsvertrags).</p>
-<p>Die anonyme Nutzungsstatistik (Abschnitt 5) dient dazu, die App zu verbessern. Rechtsgrundlage ist unser berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO.</p>
-<p>Es findet <strong>kein Tracking</strong> über andere Apps oder Websites statt. Es werden keine Daten verkauft und keine Werbenetzwerke eingebunden.</p>
+<p>Konto, Fortschritt, Profil, Käufe, personalisierte Routine und Challenges dienen dazu, dir die App und die Funktionen bereitzustellen, die du nutzt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Nutzungsvertrags).</p>
+<p>Der Zähler für Pläne pro Woche und die Server-Protokolle (Abschnitt 5) schützen die App vor Missbrauch und begrenzen die Kosten. Rechtsgrundlage ist unser berechtigtes Interesse daran (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-<h3>4. Auftragsverarbeiter</h3>
-<p>Anmeldung und Speicherung erfolgen über <strong>Google Firebase</strong> (Firebase Authentication und Cloud Firestore) der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, auf Grundlage eines Auftragsverarbeitungsvertrags. Der Datenbankstandort ist die Europäische Union (Region eur3). Weitere Informationen: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.</p>
-<p>Bei Anmeldung über Apple erfolgt die Authentifizierung über die Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland.</p>
-<p>Käufe von MODE Pro werden über Apple (App Store) abgewickelt; Verkäufer ist Apple. Zur Verwaltung deiner Käufe und Abos nutzen wir <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). RevenueCat erhält eine pseudonyme Nutzerkennung, deinen Kaufstatus und technische Gerätedaten, um zu prüfen, welche Inhalte du freigeschaltet hast. Die Übermittlung in die USA erfolgt auf Grundlage der EU-Standardvertragsklauseln. Weitere Informationen: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
+<h3>4. Dienstleister</h3>
+<p>Anmeldung, Speicherung und unser Server laufen über <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore und Cloud Functions) der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, als Auftragsverarbeiter (Art. 28 DSGVO). Die Datenbank liegt in der Europäischen Union (Region eur3), der Server in Frankfurt. Bei Anmeldung über Google ist Google Ireland Limited auch Anbieter der Anmeldung. Weitere Informationen: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.</p>
+<p>Bei Anmeldung über Apple erfolgt die Anmeldung über die Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland.</p>
+<p>Käufe von MODE Pro laufen über Apple (App Store). Verkäufer ist Apple. Zur Verwaltung deiner Käufe und Abos nutzen wir <strong>RevenueCat</strong> (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA) als Auftragsverarbeiter. RevenueCat erhält eine pseudonyme Nutzerkennung, deinen Kaufstatus und technische Gerätedaten, um zu prüfen, was du freigeschaltet hast. Die Übermittlung in die USA erfolgt auf Grundlage der EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Weitere Informationen: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
 
-<h3>5. Anonyme Nutzungsstatistik (TelemetryDeck)</h3>
-<p>Um zu verstehen, an welchen Stellen die App verbessert werden muss, sendet sie anonyme Zählungen an <strong>TelemetryDeck</strong> (TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Deutschland). Gezählt werden: App geöffnet, erreichte Schritte der Einführung, Start der ersten Routine, abgeschlossene Tage 1 bis 3 einer Routine, Anzeige der Abo-Seite und abgeschlossene Käufe (gewählter Tarif und ob mit Probezeit). Jede Zählung enthält außerdem App-Version, Plattform und App-Sprache.</p>
-<p>Damit Zählungen derselben Installation zusammengefasst werden können, erzeugt die App beim ersten Start eine Zufallszahl und speichert sie auf deinem Gerät. Sie wird vor dem Versand mit einem Zusatzwert gehasht (SHA-256) und von TelemetryDeck vor der Speicherung ein zweites Mal gehasht. Sie ist nicht mit deinem Konto, deinem Namen oder deiner E-Mail-Adresse verbunden. Eine Gerätekennung wie die Werbe-ID wird nicht ausgelesen. TelemetryDeck speichert keine IP-Adressen, setzt keine Cookies und verarbeitet die Daten in der EU.</p>
-<p>Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung der App (Art. 6 Abs. 1 lit. f DSGVO). Du kannst jederzeit widersprechen, indem du in der App unter <strong>Profil → Anonyme Statistik</strong> die Zählung ausschaltest; danach sendet die App nichts mehr. Weitere Informationen: <a href="https://telemetrydeck.com/privacy/" target="_blank" rel="noopener">telemetrydeck.com/privacy</a>.</p>
+<h3>5. Personalisierte Routine (erstellt mit Claude von Anthropic)</h3>
+<p>Die personalisierte Routine ist eine Funktion von MODE Pro. Der Plan wird mit KI erstellt, und die App kennzeichnet ihn so. Wenn du einen Plan erstellen lässt, schickt die App über unseren eigenen Server (Google Cloud Functions, Frankfurt) diese Angaben an <strong>Claude</strong>, ein KI-Modell von Anthropic:</p>
+<ul>
+  <li>dein Ziel, deine Aufsteh- und Schlafenszeit, deine festen Termine pro Wochentag mit ihren Namen und deine optionale Notiz,</li>
+  <li>was du gerade machst (zum Beispiel Schule oder Arbeit), deine Altersgruppe und wie viel Zeit am Tag du für dein Ziel einplanst,</li>
+  <li>beim Ändern oder beim Wochen-Check zusätzlich die Aufgaben deines bisherigen Plans und wie oft du welche Aufgabe abgehakt hast,</li>
+  <li>bei „Kam was dazwischen“ zusätzlich die aktuelle Uhrzeit und deinen Grund, falls du einen angibst.</li>
+</ul>
+<p>Dein Name, deine E-Mail-Adresse und deine Kontokennung gehen nicht an Anthropic. Bevor du den ersten Plan erstellst, zeigt die App dir, welche Daten an Anthropic gehen.</p>
+<p><strong>Empfänger:</strong> Unser Vertragspartner ist Anthropic Ireland, Limited. Anthropic verarbeitet die Daten in unserem Auftrag. Der Auftragsverarbeitungsvertrag ist Teil der Geschäftsbedingungen von Anthropic. Die Daten werden in den USA gespeichert. Anthropic kann die Berechnung auch in Rechenzentren in Europa, Asien oder Australien ausführen. Die Übermittlung in diese Länder ist durch die EU-Standardvertragsklauseln abgesichert, die Teil dieses Vertrags sind (Art. 46 Abs. 2 lit. c DSGVO).</p>
+<p><strong>Was Anthropic damit macht:</strong> Anthropic nutzt die Daten nicht, um seine Modelle zu trainieren. Anthropic löscht Eingaben und Ergebnisse automatisch innerhalb von 30 Tagen. Länger bewahrt Anthropic sie nur auf, wenn eine Anfrage gegen seine Nutzungsrichtlinien verstößt (bis zu 2 Jahre) oder ein Gesetz es verlangt. Weitere Informationen: <a href="https://privacy.claude.com" target="_blank" rel="noopener">privacy.claude.com</a>.</p>
+<p><strong>Was wir speichern:</strong> Deinen Plan, deine Angaben dafür und bis zu fünf frühere Pläne speichern wir mit deinem Konto, damit du sie wieder aufrufen kannst. Auf dem Server führen wir je Konto einen Zähler mit deiner Kontokennung, der Zahl deiner Pläne in der laufenden Woche und ob die kostenlose Vorschau schon genutzt wurde. Damit der Server prüfen kann, ob du MODE Pro hast, fragt er mit deiner Kontokennung bei RevenueCat nach. Zu jedem Plan schreibt der Server ein Protokoll mit Kontokennung, Art der Anfrage, ob du Pro hast, und der Länge der Anfrage. Dieses Protokoll löscht Google Cloud Logging nach 30 Tagen.</p>
+<p><strong>Rechtsgrundlage:</strong> Den Plan zu erstellen und zu speichern ist Teil der Funktion, die du nutzt (Art. 6 Abs. 1 lit. b DSGVO). Zähler und Protokoll beruhen auf unserem berechtigten Interesse, Missbrauch und Kosten zu begrenzen (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-<h3>6. Personalisierte Routine (erstellt mit Claude von Anthropic)</h3>
-<p>Wenn du die personalisierte Routine nutzt, schickt die App über unseren eigenen Server (Google Cloud Functions, Region Frankfurt) dein Ziel, optional dein Zieldatum, deine Aufsteh- und Schlafenszeit, deine festen Termine pro Wochentag, was du gerade machst (zum Beispiel Schule oder Arbeit), deine Altersgruppe, wie viel Zeit am Tag du für dein Ziel einplanst, deine optionale Notiz und für den Wochen-Check, wie oft du welche Aufgabe abgehakt hast, an <strong>Claude</strong>, ein KI-Modell der <strong>Anthropic, PBC</strong>, San Francisco, USA. Dein Name, deine E-Mail-Adresse und deine Kontokennung werden nicht übermittelt. Anthropic verarbeitet die Daten in unserem Auftrag, nutzt sie nicht zum Training seiner Modelle und löscht sie nach seinen Aufbewahrungsfristen. Die Übermittlung in die USA erfolgt auf Grundlage der EU-Standardvertragsklauseln.</p>
-<p>Der fertige Plan wird mit deinem Profil gespeichert. Damit die Zahl der Pläne pro Woche begrenzt werden kann, speichern wir auf dem Server, wie viele Pläne du in der laufenden Woche erstellt hast. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), um die die App vor dem ersten Plan bittet, und die Bereitstellung der Funktion (Art. 6 Abs. 1 lit. b DSGVO). Schreib in die Notiz nur, was du teilen möchtest.</p>
+<h3>6. Challenges mit Freunden</h3>
+<p>Wenn du eine Challenge startest oder ihr per Code beitrittst, sehen die anderen Mitglieder dieser Challenge deinen Anzeigenamen, dein Profilfoto (falls du eins festgelegt hast), die Zahl deiner geschafften Tage, deine Serie, ob du heute fertig bist, und Anstupser, die du schickst. Personen außerhalb der Challenge sehen diese Daten nicht. Die Daten liegen in Google Firebase (Abschnitt 4). Du kannst jederzeit austreten. Mit dem Löschen deines Kontos wirst du aus allen Challenges entfernt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.</p>
 
-<h3>7. Challenges mit Freunden</h3>
-<p>Wenn du eine Challenge startest oder ihr per Code beitrittst, sehen die anderen Mitglieder dieser Challenge deinen Anzeigenamen, dein Profilfoto (falls du eins festgelegt hast), die Zahl deiner geschafften Tage, deine Serie, ob du heute fertig bist, und Anstupser, die du schickst. Personen außerhalb der Challenge sehen diese Daten nicht. Die Daten liegen in Google Firebase (Abschnitt 4). Du kannst jederzeit austreten; mit dem Löschen deines Kontos wirst du aus allen Challenges entfernt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.</p>
+<h3>7. Nutzungsstatistik</h3>
+<p>Die App enthält eine anonyme Nutzungsstatistik über TelemetryDeck. Sie ist zurzeit nicht eingeschaltet, die App sendet keine Zählungen. Bevor wir sie einschalten, ergänzen wir hier, was gezählt wird und wie du widersprechen kannst.</p>
 
-<h3>8. Speicherdauer</h3>
-<p>Deine Daten werden gespeichert, bis du dein Konto löschst. Die Löschung entfernt dein Profil, deinen Fortschritt und deine Community-Beiträge unwiderruflich. Die Zufallszahl der Nutzungsstatistik liegt nur auf deinem Gerät und wird mit der App gelöscht.</p>
+<h3>8. Diese Seite</h3>
+<p>Diese Seite liegt bei GitHub Pages der GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA. Beim Aufruf speichert GitHub deine IP-Adresse, um die Seite auszuliefern und aus Sicherheitsgründen. Rechtsgrundlage ist unser berechtigtes Interesse, diese Seite erreichbar zu machen (Art. 6 Abs. 1 lit. f DSGVO). GitHub stützt die Übermittlung in die USA auf das EU-US Data Privacy Framework und die EU-Standardvertragsklauseln. Wie lange GitHub die Daten speichert, steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>. Die Seite setzt keine Cookies und lädt keine Inhalte von anderen Servern.</p>
 
-<h3>9. Deine Rechte</h3>
-<p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20 DSGVO) sowie das Recht, der Verarbeitung zu widersprechen (Art. 21). Der anonymen Nutzungsstatistik widersprichst du direkt in der App: Profil → Anonyme Statistik.</p>
-<p>Dein Konto und alle zugehörigen Daten kannst du <strong>direkt in der App löschen</strong>: Profil → Konto löschen. Alternativ genügt eine E-Mail an die oben genannte Adresse.</p>
-<p>Du hast außerdem das Recht, dich bei einer Aufsichtsbehörde zu beschweren, etwa der Berliner Beauftragten für Datenschutz und Informationsfreiheit.</p>
+<h3>9. Speicherdauer</h3>
+<ul>
+  <li>Konto, Fortschritt, Profil, Pläne und Challenges: bis du dein Konto löschst. Die Löschung entfernt sie unwiderruflich.</li>
+  <li>Bei Anthropic: höchstens 30 Tage, Ausnahmen siehe Abschnitt 5.</li>
+  <li>Server-Protokolle: 30 Tage.</li>
+  <li>Zähler für Pläne pro Woche: Er wird beim Löschen deines Kontos nicht automatisch entfernt. Schreib uns, dann löschen wir ihn sofort.</li>
+</ul>
 
-<h3>10. Gesundheitshinweis</h3>
-<p>MODE enthält allgemeine Fitness-, Ernährungs- und Mindset-Routinen, die von öffentlich bekannten Methoden inspiriert sind. Sie stellen <strong>keine medizinische Beratung</strong> dar und ersetzen keinen Arztbesuch. Kläre die Nutzung vorab ärztlich ab, insbesondere in der Schwangerschaft, bei Minderjährigkeit oder bei Herz-, Kreislauf-, Atemwegs- oder Essstörungen. Atemübungen niemals im oder am Wasser oder beim Führen eines Fahrzeugs durchführen; kaltes Wasser nie allein aufsuchen.</p>
+<h3>10. Deine Rechte</h3>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Du kannst der Verarbeitung widersprechen, wenn sie auf unserem berechtigten Interesse beruht (Art. 21).</p>
+<p>Dein Konto und alle zugehörigen Daten kannst du <strong>direkt in der App löschen</strong>: Profil → Konto löschen. Eine E-Mail an <a href="mailto:kontakt@trinity-apps.de">kontakt@trinity-apps.de</a> genügt ebenfalls.</p>
+<p>Du kannst dich auch bei einer Datenschutz-Aufsichtsbehörde beschweren, etwa bei der für uns zuständigen Berliner Beauftragten für Datenschutz und Informationsfreiheit, Alt-Moabit 59–61, 10555 Berlin.</p>
 
-<h3>11. Keine realen Personen</h3>
-<p>Die Routinen in MODE sind Archetypen (zum Beispiel „Navy Seal Routine“). Sie stellen keine realen Personen dar. MODE ist mit niemandem verbunden und wird von niemandem unterstützt.</p>
+<h3>11. Musst du Daten angeben?</h3>
+<p>Für die App brauchst du kein Konto. Ein Konto brauchst du, wenn dein Fortschritt auf mehreren Geräten da sein soll und für Challenges. Für die personalisierte Routine braucht die App dein Ziel und deine Zeiten, sonst kann kein Plan entstehen. Name, Foto, Termine und Notiz sind freiwillig.</p>
+
+<h3>12. Gesundheitshinweis</h3>
+<p>MODE enthält allgemeine Fitness-, Ernährungs- und Mindset-Routinen. Sie sind <strong>keine medizinische Beratung</strong> und ersetzen keinen Arztbesuch. Mehr dazu in den <a href="nutzungsbedingungen.html#gesundheit">Nutzungsbedingungen</a>.</p>
+
+<h3>13. Keine realen Personen</h3>
+<p>Die Routinen in MODE sind Archetypen (zum Beispiel „Navy SEAL Routine“). Sie stellen keine realen Personen dar. MODE ist mit niemandem verbunden und wird von niemandem unterstützt.</p>
 
 <h2 id="support">Support</h2>
-<p>Fragen, Fehler oder Wünsche zur App: <a href="mailto:lennert.roehrig@gmail.com">lennert.roehrig@gmail.com</a></p>
+<p>Fragen, Fehler oder Wünsche zur App: <a href="mailto:kontakt@trinity-apps.de">kontakt@trinity-apps.de</a></p>
 <p>Wir antworten in der Regel innerhalb weniger Werktage.</p>
 
 <hr>
 
 <h1 id="english">English summary</h1>
-<p class="muted">The German text above is authoritative.</p>
+<p class="muted">The German text above is authoritative. Last updated: December 2026.</p>
 
 <h2>Provider</h2>
-<address>Lennert Röhrig · Altonaer Straße 2 · 12623 Berlin · Germany<br>
-<a href="mailto:lennert.roehrig@gmail.com">lennert.roehrig@gmail.com</a> · +49 1520 6140375</address>
+<address>Trinity Apps (sole proprietorship), owner Lennert Röhrig · Altonaer Str. 2 · 12623 Berlin · Germany<br>
+<a href="mailto:kontakt@trinity-apps.de">kontakt@trinity-apps.de</a> · +49 152 06140375 · Business ID (W-IdNr) DE464764878-00001</address>
 
 <h2>Privacy</h2>
-<p><strong>What we store:</strong> your email address and an encrypted password when you register (or an identifier from Google/Apple sign-in), your display name, plus your in-app progress — chosen mode, completed tasks, streak, level, badges and community posts. Without an account, everything stays on your device except the anonymous statistics below.</p>
-<p><strong>Why:</strong> solely to run the app — sign-in and syncing your progress across devices. Legal basis: Art. 6(1)(b) GDPR. There is no cross-app or cross-site tracking, no advertising networks, and we never sell data.</p>
-<p><strong>Anonymous statistics:</strong> to see where the app needs to get better, it sends anonymous counts to TelemetryDeck GmbH (Augsburg, Germany): app opened, onboarding steps reached, first routine started, days 1 to 3 completed, subscription screen shown and purchases made (plan and whether with a trial), each with app version, platform and app language. A random number created on your device, hashed before sending and hashed again by TelemetryDeck, groups counts from the same installation. It is not linked to your account, name or email; no advertising ID is read, and TelemetryDeck stores no IP addresses and sets no cookies. Legal basis: our legitimate interest in improving the app, Art. 6(1)(f) GDPR. Switch it off any time in the app under Profile → Anonymous statistics.</p>
-<p><strong>Reminders and ratings:</strong> the daily reminder is scheduled on your device only. The rating request uses Apple's own sheet; your rating goes straight to Apple and we receive no data about it.</p>
-<p><strong>Purchases:</strong> if you buy MODE Pro, we store whether and which subscription or one-time purchase you have and when it expires. We never see your payment details; Apple is the seller and handles payment.</p>
-<p><strong>Personal routine (built with Claude by Anthropic):</strong> if you use it, the app sends your goal, optional goal date, wake and sleep time, fixed appointments per weekday, what you do right now (for example school or work), your age group, how much time a day you plan for your goal, your optional note and, for the weekly check, how often you ticked off each task, through our own server (Google Cloud Functions, Frankfurt) to Claude, an AI model by Anthropic, PBC (San Francisco, USA). Your name, email and account id are not sent. Anthropic processes the data on our behalf, does not use it to train its models and deletes it under its retention periods; transfers to the USA rely on EU standard contractual clauses. The plan is stored with your profile; the server keeps a count of plans per week. Legal basis: your consent, which the app asks for before the first plan (Art. 6(1)(a) GDPR), and providing the feature (Art. 6(1)(b) GDPR).</p>
+<p><strong>What we store:</strong> your email address and an encrypted password when you register (or an identifier from Google or Apple sign-in), your display name and optional profile photo, and your progress in the app: chosen routine, completed tasks, streak, level, badges and community posts. Without an account, everything stays on your device. Numbers you log when ticking off a task always stay on your device. We do not ask for health data; please do not write health details into the goal or note of the personal routine either.</p>
+<p><strong>Why:</strong> to run the app and the features you use. Legal basis: Art. 6(1)(b) GDPR. No advertising, no tracking across other apps or websites, and we never sell data.</p>
+<p><strong>Purchases:</strong> if you buy MODE Pro, we store whether and which subscription or one-time purchase you have and when it expires. Apple is the seller and handles payment; we never see your payment details. RevenueCat, Inc. (USA, EU standard contractual clauses) manages purchases for us and receives a pseudonymous user ID, your purchase status and technical device data.</p>
+<p><strong>Personal routine (built with Claude by Anthropic):</strong> a MODE Pro feature; the plan is made with AI and the app labels it that way. To build or change a plan, the app sends your goal, wake and sleep time, fixed appointments per weekday with their names, optional note, what you do right now (for example school or work), age group and daily time for your goal, plus, when changing a plan or for the weekly check, the tasks of your current plan and how often you ticked them off, and for "something came up" the current time and your reason, through our own server (Google Cloud Functions, Frankfurt) to Claude by Anthropic. Your name, email and account ID are not sent. Our contract partner is Anthropic Ireland, Limited, which processes the data on our behalf under a data processing agreement that is part of its terms. Data is stored in the USA and may be processed in data centres in Europe, Asia or Australia; transfers rely on EU standard contractual clauses. Anthropic does not train its models on the data and deletes inputs and outputs within 30 days, unless a request breaks its usage policy (up to 2 years) or the law requires otherwise. We store your plan, your answers and up to five earlier plans with your account; the server keeps a weekly plan counter per account and a log entry per plan (account ID, request type, Pro status, request size) that is deleted after 30 days. Legal basis: Art. 6(1)(b) GDPR for the plan, Art. 6(1)(f) GDPR (preventing abuse and limiting cost) for the counter and log. The counter is not removed automatically when you delete your account; email us and we delete it right away.</p>
 <p><strong>Challenges with friends:</strong> members of a challenge you start or join see your display name, your profile photo (if you set one), days done, streak, whether you are done today and nudges you send. Nobody outside the challenge sees this. Leave any time; deleting your account removes you from all challenges.</p>
-<p><strong>Processors:</strong> Google Firebase (Google Ireland Ltd.) for authentication and storage, database located in the EU; Anthropic, PBC (USA, EU Standard Contractual Clauses) for the AI routine; Apple Distribution International Ltd. for Sign in with Apple and payments; RevenueCat, Inc. (USA, EU Standard Contractual Clauses) for managing purchases, which receives a pseudonymous user ID, your purchase status and technical device data.</p>
-<p><strong>Retention:</strong> until you delete your account.</p>
-<p><strong>Your rights:</strong> access, rectification, erasure, restriction, portability and objection under the GDPR. You can delete your account and all associated data in the app under Profile → Delete account, or by email.</p>
+<p><strong>Usage statistics:</strong> the app contains anonymous usage statistics via TelemetryDeck. They are currently switched off and the app sends no counts.</p>
+<p><strong>Reminders and ratings:</strong> the daily reminder is scheduled on your device only. The rating request uses Apple's own sheet; your rating goes straight to Apple.</p>
+<p><strong>Processors:</strong> Google Firebase (Google Ireland Ltd.) for sign-in, storage and our server, database in the EU, server in Frankfurt; Anthropic Ireland, Limited for the personal routine; RevenueCat, Inc. for purchases. Sign in with Apple and payments run through Apple Distribution International Ltd.</p>
+<p><strong>This page:</strong> hosted on GitHub Pages by GitHub, Inc. (USA), which logs visitors' IP addresses for delivery and security (EU-US Data Privacy Framework and standard contractual clauses). No cookies, no content from other servers.</p>
+<p><strong>Retention:</strong> until you delete your account; at Anthropic at most 30 days (exceptions above); server logs 30 days.</p>
+<p><strong>Your rights:</strong> access, rectification, erasure, restriction, portability and objection under the GDPR. Delete your account and all associated data in the app under Profile → Delete account, or by email. You may also complain to a supervisory authority, for example the Berlin Commissioner for Data Protection and Freedom of Information, Alt-Moabit 59–61, 10555 Berlin.</p>
+
+<h2>Terms of use</h2>
+<p>See the <a href="nutzungsbedingungen.html#english">terms of use</a>.</p>
 
 <h2>Health notice</h2>
-<p>MODE contains general fitness, nutrition and mindset routines inspired by publicly described habits. This is not medical advice and no substitute for a doctor. Consult a physician before starting, particularly if you are pregnant, under 18, or have a heart, circulation, breathing or eating-related condition. Never perform breathing exercises in or near water or while driving, and never enter cold water alone.</p>
+<p>MODE contains general fitness, nutrition and mindset routines. This is not medical advice and no substitute for a doctor. More in the <a href="nutzungsbedingungen.html#english">terms of use</a>.</p>
 
 <h2>No real people</h2>
 <p>The routines in MODE are archetypes (for example "Navy SEAL Routine"). They do not depict real people. MODE is not affiliated with or endorsed by anyone.</p>
 
 <h2>Support</h2>
-<p><a href="mailto:lennert.roehrig@gmail.com">lennert.roehrig@gmail.com</a></p>
+<p><a href="mailto:kontakt@trinity-apps.de">kontakt@trinity-apps.de</a></p>
 
 </body>
 </html>
